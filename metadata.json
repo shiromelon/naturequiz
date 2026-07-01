@@ -1,0 +1,6 @@
+{
+  "name": "環境サバイバルクイズ",
+  "description": "森林、海洋、そして災害をテーマにした環境サバイバルクイズゲームです。正しい知識を学び、全てのステージをクリアして部屋から脱出しましょう。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
